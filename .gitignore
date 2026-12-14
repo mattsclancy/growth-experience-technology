@@ -1,0 +1,11 @@
+# survey microdata: not redistributable
+*.dta
+*.dta.zip
+F00011930-*.zip
+data/
+qjaf056*.pdf
+# environments
+.venv/
+.venv312/
+__pycache__/
+.DS_Store
