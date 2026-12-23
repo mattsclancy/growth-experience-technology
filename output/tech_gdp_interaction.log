@@ -1,0 +1,53 @@
+z     baseline         tech_good core3  l=0  P +0.031(0.021)  G -0.005(0.013)  PxG +0.002(0.004) p=0.627  N=367,707 c=94
+z     baseline         e234      core3  l=0  P +0.029(0.020)  G -0.045(0.016)  PxG +0.007(0.007) p=0.341  N=189,543 c=82
+z     baseline         ai_help   core3  l=0  P +0.031(0.015)  G -0.027(0.019)  PxG -0.006(0.009) p=0.512  N=148,889 c=132
+z     life sat (E016)  life_sat  core3  l=0  P +0.032(0.020)  G -0.012(0.017)  PxG -0.002(0.005) p=0.607  N=364,291 c=94
+z2.5  baseline         tech_good core3  l=0  P +0.026(0.022)  G +0.002(0.015)  PxG +0.001(0.005) p=0.804  N=367,707 c=94
+z2.5  baseline         e234      core3  l=0  P +0.031(0.021)  G -0.044(0.020)  PxG +0.005(0.008) p=0.558  N=189,543 c=82
+z2.5  baseline         ai_help   core3  l=0  P +0.040(0.015)  G -0.039(0.023)  PxG -0.005(0.009) p=0.565  N=148,889 c=132
+z2.5  life sat (E016)  life_sat  core3  l=0  P +0.037(0.020)  G -0.019(0.019)  PxG -0.004(0.006) p=0.448  N=364,291 c=94
+split baseline         tech_good core3  l=0  P +0.014(0.014)  G +0.003(0.013)  PxG +0.003(0.010) p=0.757  N=367,707 c=94
+split baseline         e234      core3  l=0  P +0.005(0.011)  G -0.021(0.018)  PxG -0.009(0.011) p=0.399  N=189,543 c=82
+split baseline         ai_help   core3  l=0  P +0.013(0.012)  G -0.032(0.019)  PxG +0.004(0.010) p=0.686  N=148,889 c=132
+split life sat (E016)  life_sat  core3  l=0  P -0.001(0.011)  G +0.004(0.016)  PxG -0.014(0.012) p=0.259  N=364,291 c=94
+z     baseline         tech_good g_tfp  l=0  P -0.022(0.013)  G +0.019(0.018)  PxG +0.004(0.002) p=0.011  N=267,482 c=86
+z     baseline         e234      g_tfp  l=0  P +0.005(0.016)  G -0.034(0.028)  PxG -0.006(0.004) p=0.193  N=154,707 c=70
+z     baseline         ai_help   g_tfp  l=0  P +0.010(0.015)  G -0.015(0.019)  PxG -0.007(0.005) p=0.209  N=127,734 c=111
+z     life sat (E016)  life_sat  g_tfp  l=0  P +0.018(0.015)  G -0.043(0.023)  PxG -0.003(0.003) p=0.387  N=265,368 c=86
+z2.5  baseline         tech_good g_tfp  l=0  P -0.015(0.014)  G +0.016(0.024)  PxG +0.004(0.004) p=0.227  N=267,482 c=86
+z2.5  baseline         e234      g_tfp  l=0  P +0.004(0.016)  G -0.036(0.030)  PxG -0.009(0.006) p=0.175  N=154,707 c=70
+z2.5  baseline         ai_help   g_tfp  l=0  P +0.001(0.015)  G +0.015(0.018)  PxG -0.018(0.008) p=0.025  N=127,734 c=111
+z2.5  life sat (E016)  life_sat  g_tfp  l=0  P +0.009(0.016)  G -0.031(0.025)  PxG -0.000(0.005) p=0.995  N=265,368 c=86
+split baseline         tech_good g_tfp  l=0  P +0.024(0.010)  G -0.018(0.016)  PxG +0.022(0.014) p=0.100  N=267,482 c=86
+split baseline         e234      g_tfp  l=0  P +0.012(0.013)  G -0.038(0.024)  PxG -0.007(0.017) p=0.683  N=154,707 c=70
+split baseline         ai_help   g_tfp  l=0  P +0.011(0.012)  G +0.022(0.021)  PxG -0.058(0.020) p=0.004  N=127,734 c=111
+split life sat (E016)  life_sat  g_tfp  l=0  P +0.020(0.012)  G -0.025(0.020)  PxG -0.016(0.016) p=0.320  N=265,368 c=86
+z     drop oil         tech_good core3  l=0  P +0.015(0.022)  G +0.016(0.013)  PxG +0.003(0.004) p=0.551  N=338,868 c=82
+z     surveys 2005+    tech_good core3  l=0  P +0.040(0.025)  G -0.018(0.017)  PxG +0.006(0.006) p=0.357  N=197,255 c=83
+z     baseline         tech_good core3  l=1  P +0.024(0.018)  G -0.004(0.013)  PxG -0.001(0.007) p=0.898  N=367,707 c=94
+z     baseline         e234      core3  l=1  P +0.036(0.020)  G -0.030(0.022)  PxG -0.005(0.008) p=0.534  N=189,543 c=82
+z     baseline         ai_help   core3  l=1  P +0.011(0.017)  G -0.035(0.014)  PxG -0.013(0.005) p=0.016  N=148,889 c=132
+z     life sat (E016)  life_sat  core3  l=1  P +0.023(0.015)  G +0.006(0.013)  PxG -0.018(0.007) p=0.008  N=364,291 c=94
+z2.5  baseline         tech_good core3  l=1  P +0.017(0.019)  G +0.009(0.018)  PxG -0.001(0.008) p=0.933  N=367,707 c=94
+z2.5  baseline         e234      core3  l=1  P +0.035(0.021)  G -0.026(0.025)  PxG -0.005(0.009) p=0.595  N=189,543 c=82
+z2.5  baseline         ai_help   core3  l=1  P +0.009(0.020)  G -0.028(0.021)  PxG -0.012(0.010) p=0.249  N=148,889 c=132
+z2.5  life sat (E016)  life_sat  core3  l=1  P +0.026(0.016)  G -0.006(0.017)  PxG -0.018(0.008) p=0.036  N=364,291 c=94
+split baseline         tech_good core3  l=1  P +0.007(0.014)  G +0.002(0.013)  PxG -0.002(0.009) p=0.824  N=367,707 c=94
+split baseline         e234      core3  l=1  P +0.001(0.012)  G -0.029(0.025)  PxG +0.000(0.013) p=0.983  N=189,543 c=82
+split baseline         ai_help   core3  l=1  P -0.024(0.018)  G -0.013(0.012)  PxG -0.023(0.013) p=0.072  N=148,889 c=132
+split life sat (E016)  life_sat  core3  l=1  P -0.024(0.012)  G +0.023(0.012)  PxG -0.029(0.012) p=0.015  N=364,291 c=94
+z     baseline         tech_good g_tfp  l=1  P -0.059(0.022)  G +0.067(0.022)  PxG +0.003(0.001) p=0.063  N=267,482 c=86
+z     baseline         e234      g_tfp  l=1  P +0.028(0.028)  G -0.022(0.039)  PxG -0.010(0.010) p=0.322  N=154,707 c=70
+z     baseline         ai_help   g_tfp  l=1  P +0.014(0.027)  G -0.004(0.032)  PxG +0.002(0.002) p=0.436  N=127,734 c=111
+z     life sat (E016)  life_sat  g_tfp  l=1  P +0.016(0.030)  G -0.018(0.035)  PxG -0.004(0.002) p=0.027  N=265,368 c=86
+z2.5  baseline         tech_good g_tfp  l=1  P -0.055(0.023)  G +0.061(0.029)  PxG +0.009(0.008) p=0.251  N=267,482 c=86
+z2.5  baseline         e234      g_tfp  l=1  P +0.027(0.030)  G -0.010(0.039)  PxG -0.012(0.012) p=0.310  N=154,707 c=70
+z2.5  baseline         ai_help   g_tfp  l=1  P +0.019(0.026)  G +0.011(0.028)  PxG -0.018(0.013) p=0.190  N=127,734 c=111
+z2.5  life sat (E016)  life_sat  g_tfp  l=1  P +0.001(0.028)  G +0.015(0.033)  PxG +0.001(0.009) p=0.910  N=265,368 c=86
+split baseline         tech_good g_tfp  l=1  P -0.006(0.015)  G -0.004(0.019)  PxG +0.008(0.022) p=0.719  N=267,482 c=86
+split baseline         e234      g_tfp  l=1  P +0.031(0.019)  G +0.000(0.035)  PxG -0.029(0.026) p=0.260  N=154,707 c=70
+split baseline         ai_help   g_tfp  l=1  P +0.006(0.015)  G +0.007(0.020)  PxG -0.015(0.023) p=0.513  N=127,734 c=111
+split life sat (E016)  life_sat  g_tfp  l=1  P +0.032(0.015)  G +0.013(0.018)  PxG -0.010(0.022) p=0.666  N=265,368 c=86
+z     drop oil         tech_good core3  l=1  P +0.011(0.019)  G +0.019(0.020)  PxG +0.003(0.008) p=0.743  N=338,868 c=82
+z     surveys 2005+    tech_good core3  l=1  P +0.033(0.018)  G -0.016(0.015)  PxG -0.002(0.006) p=0.753  N=197,255 c=83
+Saved output/tech_gdp_interaction.csv
